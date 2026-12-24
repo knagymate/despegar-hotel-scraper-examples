@@ -1,0 +1,11 @@
+{
+  "search": "Mendoza",
+  "countrySite": "AR",
+  "checkIn": "2027-04-05",
+  "checkOut": "2027-04-08",
+  "accommodationCategory": "hotel",
+  "mealPlans": [
+    "breakfast"
+  ],
+  "maxItems": 50
+}

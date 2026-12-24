@@ -1,0 +1,11 @@
+{
+  "search": "Buenos Aires",
+  "checkIn": "2027-03-10",
+  "checkOut": "2027-03-13",
+  "sortBy": "price_low_to_high",
+  "includeNearbyAreas": false,
+  "accommodationCategory": "hotel",
+  "minReviewScore": "8",
+  "freeCancellation": true,
+  "maxItems": 50
+}

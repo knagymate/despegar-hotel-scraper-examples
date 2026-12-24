@@ -1,0 +1,61 @@
+name,propertyType,address.zone,address.city,address.country,stars,reviewScore,reviewCount,pricePerNight,totalPrice,originalTotalPrice,discountPercent,priceCurrency,taxInfo,freeCancellation,payAtProperty,checkIn,checkOut,nights,adults,countrySite,scrapedAt
+Hotel Histórico San Telmo,Hotel,San Telmo,Buenos Aires,Argentina,3,9.6,5,28,86,,,USD,Taxes included,True,True,2027-03-10,2027-03-13,3,2,US,2026-12-23
+Elefante Rosa Hostel,Bed and breakfast,San Cristobal,Buenos Aires,Argentina,2,9.4,30,32,96,106,10,USD,Taxes included,True,True,2027-03-10,2027-03-13,3,2,US,2026-12-23
+Hotel Alcazar,Hotel,Monserrat,Buenos Aires,Argentina,1,8.4,2,32,96,140,32,USD,Taxes included,True,True,2027-03-10,2027-03-13,3,2,US,2026-12-23
+PH Palermo Hostel,Hostel,Palermo,Buenos Aires,Argentina,2,8.7,36,39,118,132,10,USD,Taxes included,True,True,2027-03-10,2027-03-13,3,2,US,2026-12-23
+Baires House,Inn,Balvanera,Buenos Aires,Argentina,3,8,4,42,126,,,USD,Taxes included,True,True,2027-03-10,2027-03-13,3,2,US,2026-12-23
+Up Retiro,Hotel,Downtown,Buenos Aires,Argentina,3,8.2,377,42,128,138,7,USD,Taxes included,True,False,2027-03-10,2027-03-13,3,2,US,2026-12-23
+Up Central Córdoba,Hotel,Retiro,Buenos Aires,Argentina,3,9,176,45,136,152,11,USD,Taxes included,True,True,2027-03-10,2027-03-13,3,2,US,2026-12-23
+Bagu Buenos Aires,Hotel,Downtown,Buenos Aires,Argentina,3,8.3,12,46,138,182,25,USD,Taxes included,True,False,2027-03-10,2027-03-13,3,2,US,2026-12-23
+Casa Reina Palermo Queens,Hostel,Palermo,Buenos Aires,Argentina,3,10,1,46,138,152,10,USD,Taxes included,True,True,2027-03-10,2027-03-13,3,2,US,2026-12-23
+La Fresque Hotel,Hotel,Monserrat,Buenos Aires,Argentina,2,8.4,1331,50,150,300,50,USD,Taxes included,True,True,2027-03-10,2027-03-13,3,2,US,2026-12-23
+Up América Plaza,Hotel,Balvanera,Buenos Aires,Argentina,3,8,2034,52,156,172,10,USD,Taxes included,True,True,2027-03-10,2027-03-13,3,2,US,2026-12-23
+Two Hotel Buenos Aires,Hotel,Montserrat,Buenos Aires,Argentina,3,8.3,3895,52,156,346,55,USD,Taxes included,True,False,2027-03-10,2027-03-13,3,2,US,2026-12-23
+Circus Hotel & Hostel,Hostel,Constitución,Buenos Aires,Argentina,2,8.4,544,52,158,200,21,USD,Taxes included,True,True,2027-03-10,2027-03-13,3,2,US,2026-12-23
+Up Barrio Norte,Hotel,Recoleta,Buenos Aires,Argentina,3,9.2,965,53,160,198,19,USD,Taxes included,True,False,2027-03-10,2027-03-13,3,2,US,2026-12-23
+Facon Grande,Hotel,Downtown,Buenos Aires,Argentina,3,8.6,230,56,168,234,28,USD,Taxes included,True,True,2027-03-10,2027-03-13,3,2,US,2026-12-23
+Up America Plaza,Hotel,Balvanera,Buenos Aires,Argentina,3,8,45,57,172,,,USD,Taxes included,True,False,2027-03-10,2027-03-13,3,2,US,2026-12-23
+Hotel Boutique Racó de Buenos Aires,Hotel,Almagro,Buenos Aires,Argentina,3,9,292,58,174,268,35,USD,Taxes included,True,True,2027-03-10,2027-03-13,3,2,US,2026-12-23
+Hotel Casa Recoleta,Hotel,Barrio Norte,Buenos Aires,Argentina,3,8.7,30,60,180,200,10,USD,Taxes included,True,True,2027-03-10,2027-03-13,3,2,US,2026-12-23
+Esmeralda Palace Hotel,Hotel,Downtown,Buenos Aires,Argentina,3,8.1,457,63,190,,,USD,Taxes included,True,False,2027-03-10,2027-03-13,3,2,US,2026-12-23
+Up Laprida - Solo adultos,Hotel,Barrio Norte,Buenos Aires,Argentina,3,8.8,186,65,196,222,12,USD,Taxes included,True,False,2027-03-10,2027-03-13,3,2,US,2026-12-23
+Casa Stella Rooms,Hostel,Manga,Cartagena de Indias,Colombia,1,9.8,9,473122,1892488,,,COP,"Incluye impuestos, tasas y cargos, excepto el IVA",False,False,2027-03-15,2027-03-19,4,2,CO,2026-12-23
+OZ Hotel Collection,Hotel,Bocagrande,Cartagena de Indias,Colombia,4,9.6,1473,632466,2529864,3162332,20,COP,"Incluye impuestos, tasas y cargos, excepto el IVA",True,False,2027-03-15,2027-03-19,4,2,CO,2026-12-23
+Los Patios Hostel,Hostel,Centro,Cartagena de Indias,Colombia,2,9.6,65,355800,1423200,,,COP,"Incluye impuestos, tasas y cargos, excepto el IVA",True,True,2027-03-15,2027-03-19,4,2,CO,2026-12-23
+Santa Cecilia B&B,Hotel,Getsemani,Cartagena de Indias,Colombia,4,9.5,60,647972,2591888,,,COP,"Incluye impuestos, tasas y cargos, excepto el IVA",False,False,2027-03-15,2027-03-19,4,2,CO,2026-12-23
+InterContinental Cartagena De Indias by IHG,Hotel,Bocagrande,Cartagena de Indias,Colombia,5,9.4,1922,866855,3467420,,,COP,"Incluye impuestos, tasas y cargos, excepto el IVA",True,False,2027-03-15,2027-03-19,4,2,CO,2026-12-23
+Hyatt Regency Cartagena,Hotel,Bocagrande,Cartagena de Indias,Colombia,4,9.4,1585,859201,3436804,,,COP,"Incluye impuestos, tasas y cargos, excepto el IVA",True,False,2027-03-15,2027-03-19,4,2,CO,2026-12-23
+Hotel Dann Cartagena,Hotel,Laguito,Cartagena de Indias,Colombia,4,9.2,2713,739515,2958060,4621972,36,COP,"Incluye impuestos, tasas y cargos, excepto el IVA",True,False,2027-03-15,2027-03-19,4,2,CO,2026-12-23
+Casa Bustamante Hotel Boutique,Hotel,El Cabrero,Cartagena de Indias,Colombia,3,9.2,293,816795,3267180,4667400,30,COP,"Incluye impuestos, tasas y cargos, excepto el IVA",False,True,2027-03-15,2027-03-19,4,2,CO,2026-12-23
+Varanasi Hotel Boutique,Hotel,Urbanizacion Eliana,Cartagena de Indias,Colombia,3,9.2,798,445250,1781000,2740000,35,COP,"Incluye impuestos, tasas y cargos, excepto el IVA",False,True,2027-03-15,2027-03-19,4,2,CO,2026-12-23
+Casa Morales Getsemani,Apart-hotel,Getsemani,Cartagena de Indias,Colombia,3,9.2,142,800260,3201040,3951900,19,COP,"Incluye impuestos, tasas y cargos, excepto el IVA",False,True,2027-03-15,2027-03-19,4,2,CO,2026-12-23
+Hotel Zuriel Boutique,Hotel,Crespo,Cartagena de Indias,Colombia,3,9.1,157,401511,1606044,2549272,37,COP,"Incluye impuestos, tasas y cargos, excepto el IVA",True,True,2027-03-15,2027-03-19,4,2,CO,2026-12-23
+Hotel San Martin,Hotel,Bocagrande,Cartagena de Indias,Colombia,3,9,1522,422500,1690000,,,COP,"Incluye impuestos, tasas y cargos, excepto el IVA",True,False,2027-03-15,2027-03-19,4,2,CO,2026-12-23
+Hotel Capilla del Mar,Hotel,Bocagrande,Cartagena de Indias,Colombia,4,9,2962,766824,3067296,,,COP,"Incluye impuestos, tasas y cargos, excepto el IVA",True,False,2027-03-15,2027-03-19,4,2,CO,2026-12-23
+Hotel Almirante Cartagena - Colombia,Hotel,Bocagrande,Cartagena de Indias,Colombia,5,9,3180,623749,2494996,4024184,38,COP,"Incluye impuestos, tasas y cargos, excepto el IVA",True,False,2027-03-15,2027-03-19,4,2,CO,2026-12-23
+Radisson Cartagena Ocean Pavillion Hotel,Hotel,La Boquilla,Cartagena de Indias,Colombia,5,9,2006,929132,3716528,,,COP,"Incluye impuestos, tasas y cargos, excepto el IVA",False,False,2027-03-15,2027-03-19,4,2,CO,2026-12-23
+HOTEL CASA OBED,Hotel,El Cabrero,Cartagena de Indias,Colombia,2,8.9,18,315900,1263600,,,COP,"Incluye impuestos, tasas y cargos, excepto el IVA",False,False,2027-03-15,2027-03-19,4,2,CO,2026-12-23
+Oresca Hostel,Hostel,Urbanizacion Eliana,Cartagena de Indias,Colombia,2,8.8,163,261000,1044000,1160000,10,COP,"Incluye impuestos, tasas y cargos, excepto el IVA",True,True,2027-03-15,2027-03-19,4,2,CO,2026-12-23
+Hotel Caribe By Faranda Grand Cartagena,Hotel,Bocagrande,Cartagena de Indias,Colombia,,8.8,3507,885561,3542244,3728680,5,COP,"Incluye impuestos, tasas y cargos, excepto el IVA",True,False,2027-03-15,2027-03-19,4,2,CO,2026-12-23
+Casa Hotel Nurandy,Hotel,La Boquilla,Cartagena de Indias,Colombia,2,8.8,19,207000,828000,,,COP,"Incluye impuestos, tasas y cargos, excepto el IVA",False,True,2027-03-15,2027-03-19,4,2,CO,2026-12-23
+Hotel AT THE PARK,Hotel,San Diego,Cartagena de Indias,Colombia,2,8.8,146,734400,2937600,3672000,20,COP,"Incluye impuestos, tasas y cargos, excepto el IVA",False,True,2027-03-15,2027-03-19,4,2,CO,2026-12-23
+Portal Plaza Suites,Apart-hotel,Centro,Mendoza,Argentina,4,8.8,1431,220212,660638,,,ARS,Impuestos incluidos,True,False,2027-04-05,2027-04-08,3,2,AR,2026-12-23
+Premium Tower Suites,Apart-hotel,Centro,Mendoza,Argentina,4,8.1,3208,228687,686062,,,ARS,Impuestos incluidos,True,False,2027-04-05,2027-04-08,3,2,AR,2026-12-23
+Amérian Mendoza,Hotel,Centro,Mendoza,Argentina,4,8.7,1761,199988,599966,789430,,ARS,Impuestos incluidos,True,False,2027-04-05,2027-04-08,3,2,AR,2026-12-23
+Condor Suites,Apart-hotel,,Mendoza,Argentina,3,8.6,1826,134302,402908,610470,,ARS,Impuestos incluidos,True,False,2027-04-05,2027-04-08,3,2,AR,2026-12-23
+Mora Hostel,Hostel,,Mendoza,Argentina,1,7.6,42,118086,354260,,,ARS,Impuestos incluidos,False,True,2027-04-05,2027-04-08,3,2,AR,2026-12-23
+Hathor Hotels Mendoza,Hotel,Guaymallen,Mendoza,Argentina,3,8.5,1103,173834,521504,585960,,ARS,Impuestos incluidos,True,False,2027-04-05,2027-04-08,3,2,AR,2026-12-23
+Hotel Mendoza,Hotel,Centro,Mendoza,Argentina,3,7.5,1253,220400,661200,696002,,ARS,Impuestos incluidos,True,False,2027-04-05,2027-04-08,3,2,AR,2026-12-23
+Apart Hotel Quijote by DOT Suites,Apart-hotel,Luján de Cuyo,Mendoza,Argentina,3,9,213,128573,385720,476202,19,ARS,Impuestos incluidos,False,True,2027-04-05,2027-04-08,3,2,AR,2026-12-23
+Nutibara Hotel,Hotel,Centro,Mendoza,Argentina,3,9.3,777,193600,580800,,,ARS,Impuestos incluidos,True,False,2027-04-05,2027-04-08,3,2,AR,2026-12-23
+Fuente Mayor Hotel Terminal,Hotel,Guaymallen,Mendoza,Argentina,3,8.1,95,187098,561296,,,ARS,Impuestos incluidos,True,False,2027-04-05,2027-04-08,3,2,AR,2026-12-23
+Crillon Hotel Mendoza,Hotel,Centro,Mendoza,Argentina,3,8.2,1883,157074,471222,501302,,ARS,Impuestos incluidos,True,False,2027-04-05,2027-04-08,3,2,AR,2026-12-23
+Casa Entonada,Hotel,Luján de Cuyo,Mendoza,Argentina,3,9.2,83,231198,693596,866998,,ARS,Impuestos incluidos,False,False,2027-04-05,2027-04-08,3,2,AR,2026-12-23
+Hotel M,Hotel,Centro,Mendoza,Argentina,3,8,632,98256,294768,346786,,ARS,Impuestos incluidos,True,False,2027-04-05,2027-04-08,3,2,AR,2026-12-23
+Cordon del Plata,Hotel,Centro,Mendoza,Argentina,3,7.3,1564,83284,249852,308464,,ARS,Impuestos incluidos,True,False,2027-04-05,2027-04-08,3,2,AR,2026-12-23
+Hotel Provincial,Hotel,Centro,Mendoza,Argentina,3,8.5,1230,212702,638106,,,ARS,Impuestos incluidos,True,False,2027-04-05,2027-04-08,3,2,AR,2026-12-23
+Soltigua Apart Hotel Mendoza,Apart-hotel,,Mendoza,Argentina,3,8.1,1409,170398,511194,709994,,ARS,Impuestos incluidos,True,False,2027-04-05,2027-04-08,3,2,AR,2026-12-23
+Hotel América,Hotel,,Mendoza,Argentina,2,7.7,784,129985,389956,,,ARS,Impuestos incluidos,True,False,2027-04-05,2027-04-08,3,2,AR,2026-12-23
+Agua del Corral Hotel & Spa,Hotel,Centro,Mendoza,Argentina,4,8.4,342,209294,627882,765712,,ARS,Impuestos incluidos,True,False,2027-04-05,2027-04-08,3,2,AR,2026-12-23
+Club Tapiz,Hotel,,Mendoza,Argentina,3,9.2,85,295419,886258,,,ARS,Impuestos incluidos,True,True,2027-04-05,2027-04-08,3,2,AR,2026-12-23
+Altezza Apart & Suites,Apart-hotel,Centro,Mendoza,Argentina,4,8.2,954,193734,581202,,,ARS,Impuestos incluidos,True,False,2027-04-05,2027-04-08,3,2,AR,2026-12-23

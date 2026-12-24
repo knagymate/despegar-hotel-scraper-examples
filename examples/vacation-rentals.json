@@ -1,0 +1,11 @@
+{
+  "search": "Florianopolis",
+  "checkIn": "2027-02-20",
+  "checkOut": "2027-02-27",
+  "adults": 4,
+  "accommodationCategory": "vacation_rental",
+  "amenities": [
+    "pool"
+  ],
+  "maxItems": 50
+}

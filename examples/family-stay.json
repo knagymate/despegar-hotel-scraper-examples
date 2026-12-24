@@ -1,0 +1,14 @@
+{
+  "search": "Cartagena de Indias",
+  "countrySite": "CO",
+  "checkIn": "2027-03-15",
+  "checkOut": "2027-03-19",
+  "childrenAges": [
+    4,
+    9
+  ],
+  "sortBy": "review_score",
+  "accommodationCategory": "hotel",
+  "maxTotalPrice": 4000000,
+  "maxItems": 50
+}
